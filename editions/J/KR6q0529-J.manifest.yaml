@@ -1,0 +1,152 @@
+canonical_identifier: bkk:krp/KR6q0529/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0529/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 丹霞澹歸禪師語錄
+  identifiers:
+    krp: KR6q0529
+    cbeta: J38nB409
+    cbeta_old_id: J38nB409
+    authorityid: CA0006029
+    json_key: JB409
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J38/J38nB409.xml
+    old_id: J38nB409
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0529_000-J.yaml, hash: 'sha256:b8418d193ffe9f080a9fa03de20af7c0bae7b1ca51c6b3902c4b655ba6d5d5e9'}
+  - {seq: 1, filename: KR6q0529_001-J.yaml, hash: 'sha256:dad233a1cdcce35d144098b3b3262bb8ceed7c7a4b3f731f40f2fc9f781a0fe7'}
+  - {seq: 2, filename: KR6q0529_002-J.yaml, hash: 'sha256:0425e5da96fb013039c2d329f28367753e91d8b4ae99ce58ffbd38bb5cc3733e'}
+  - {seq: 3, filename: KR6q0529_003-J.yaml, hash: 'sha256:0af37e359271c1005d5e9b283202603ea7db089f9e079d989d60363423a6f286'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0529_000-J.markers.yaml, hash: 'sha256:5aca608e6fb1ea8b84ffa7dd81d7fc0fad37e2e643abca2aa0a61de3f0fc9a69'}
+  - {seq: 1, role: markers, filename: assets/KR6q0529_001-J.markers.yaml, hash: 'sha256:c944ee67b19099862927044a5d6bebed2a0191ff1cf12494d2e4515e106e980a'}
+  - {seq: 2, role: markers, filename: assets/KR6q0529_002-J.markers.yaml, hash: 'sha256:73a967cbacbe00b7a494a27a89e92539bef5796041c46c347e9cc53dc13661cc'}
+  - {seq: 3, role: markers, filename: assets/KR6q0529_003-J.markers.yaml, hash: 'sha256:b6b34cad89a371fdcb18fa7db4951ed81248270ac892152417dce2dc1e0f2b86'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0529_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 15274
+  label: 丹霞澹歸釋禪師語錄卷一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0529_J_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0529_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 15778
+  label: 丹霞澹歸釋禪師語錄卷二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0529_J_002-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 示眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0529_J_002-mulu-2
+    span:
+    - body
+    - 9955
+    - 9955
+  label: 佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0529_J_002-mulu-3
+    span:
+    - body
+    - 13684
+    - 13684
+  label: 遺命
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0529_J_002-mulu-4
+    span:
+    - body
+    - 13950
+    - 13950
+  label: 問荅
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0529_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 17259
+  label: 丹霞澹歸釋禪師語錄卷三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0529_J_003-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 拈古頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0529_J_003-mulu-2
+    span:
+    - body
+    - 7010
+    - 7010
+  label: 頌古拈
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0529_J_003-mulu-3
+    span:
+    - body
+    - 14089
+    - 14089
+  label: 行狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0529_J_003-mulu-4
+    span:
+    - body
+    - 15421
+    - 15421
+  label: 塔銘
+  type: mulu
+  level: 1
+hash: sha256:b452ef3e1a9d5895e1271adc9ecf5367ee5b9065182e9c312374094549d7dc2b

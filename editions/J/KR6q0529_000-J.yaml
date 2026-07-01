@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0529/j/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 丹霞澹歸禪師語錄
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J38/J38nB409.xml
+    old_id: J38nB409
+hash: sha256:b8418d193ffe9f080a9fa03de20af7c0bae7b1ca51c6b3902c4b655ba6d5d5e9
