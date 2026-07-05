@@ -22,13 +22,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0529_000.yaml, hash: 'sha256:b8418d193ffe9f080a9fa03de20af7c0bae7b1ca51c6b3902c4b655ba6d5d5e9'}
-  - {seq: 1, filename: KR6q0529_001.yaml, hash: 'sha256:77b1379769289a2ae309d32dcbd60ed0c442fd7a0db7e85dcb71448f1797abdf'}
-  - {seq: 2, filename: KR6q0529_002.yaml, hash: 'sha256:e7a2e9772c733ca1d1c094353c95ddff32a283b3a03ff0f54ec3e750982c6b5e'}
-  - {seq: 3, filename: KR6q0529_003.yaml, hash: 'sha256:b673680db437c2b78fba538e32d3bc867b633fff64d243a90510b5ad499dbedc'}
+  - {seq: 1, filename: KR6q0529_001.yaml, hash: 'sha256:dad233a1cdcce35d144098b3b3262bb8ceed7c7a4b3f731f40f2fc9f781a0fe7'}
+  - {seq: 2, filename: KR6q0529_002.yaml, hash: 'sha256:0425e5da96fb013039c2d329f28367753e91d8b4ae99ce58ffbd38bb5cc3733e'}
+  - {seq: 3, filename: KR6q0529_003.yaml, hash: 'sha256:0af37e359271c1005d5e9b283202603ea7db089f9e079d989d60363423a6f286'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0529_001.markers.yaml, hash: 'sha256:0abe2f83e2ebfa77e989a960b45b500167b7f0bb8fe6c9381e3979085295d6c7'}
-  - {seq: 2, role: markers, filename: assets/KR6q0529_002.markers.yaml, hash: 'sha256:ea8d7ee587ff5cd56a188cb96d7a52d648f2268d68e27f97cdd8d5ecf33828a3'}
-  - {seq: 3, role: markers, filename: assets/KR6q0529_003.markers.yaml, hash: 'sha256:c3137b63448c4c4027d37ede27dde8367d1f43a0e26135fd377b8ffffdf3ab78'}
+  - {seq: 0, role: markers, filename: assets/KR6q0529_000.markers.yaml, hash: 'sha256:4cc1d8ac054cfc7499593693b8c00267efecbdad5949386931c5fcb948163948'}
+  - {seq: 1, role: markers, filename: assets/KR6q0529_001.markers.yaml, hash: 'sha256:0434a13aca06cbd67f6f217e919979a824667082f98395d9698025158f86a583'}
+  - {seq: 2, role: markers, filename: assets/KR6q0529_002.markers.yaml, hash: 'sha256:afbc3304baa2d7f03c565c0ea1fb098a3f3fcab46a12d30e6875c48eeb0f2c10'}
+  - {seq: 3, role: markers, filename: assets/KR6q0529_003.markers.yaml, hash: 'sha256:2eb449bc58e7347fbea556415249b4b8131343b0f9cc7e458b7affd1809ad780'}
 table_of_contents:
 - ref:
     seq: 1
@@ -150,7 +151,4 @@ table_of_contents:
   label: 塔銘
   type: mulu
   level: 1
-hash: sha256:35a38095c9783eef12c45e6b81d46628958deb6b508edadb9a7748910c5e1067
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a7d0e87ffec771ec018eb01c95081b5e01d6d4ab0cebf7e3b4fd5fdaa9c5f9ee
